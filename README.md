@@ -46,12 +46,12 @@ Total: **3,307** lines of code across **27** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-22 | 0 | 1 | 1 | 0 | 2 | 1 |
-| 360d | 2025-12-24 | 0 | 6 | 4 | 2 | 3 | 8 |
-| last720d | 2024-12-29 | 0 | 15 | 5 | 9 | 4 | 23 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-23 | 0 | 1 | 1 | 0 | 2 | 1 |
+| 360d | 2025-12-25 | 0 | 6 | 4 | 2 | 3 | 8 |
+| last720d | 2024-12-30 | 0 | 15 | 5 | 9 | 4 | 23 |
 
 ## Release assets
 
@@ -62,18 +62,6 @@ Total: **3,307** lines of code across **27** files in the top 5 languages.
 | [igrep-v1.3.0-x86_64-pc-windows-msvc.zip](https://github.com/konradsz/igrep/releases/download/v1.3.0/igrep-v1.3.0-x86_64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/x64` |
 | [igrep-v1.3.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/konradsz/igrep/releases/download/v1.3.0/igrep-v1.3.0-x86_64-unknown-linux-gnu.tar.gz) | 2.5 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/igrep). **15** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.3.0` | ✅ latest |
-| Homebrew | `1.3.0` | ✅ latest |
-| Nix unstable | `1.3.0` | ✅ latest |
-| Alpine edge | `1.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.3.0~0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for igrep lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `igrep` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +71,4 @@ Install metadata for igrep lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:08:19Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:59:46Z._
